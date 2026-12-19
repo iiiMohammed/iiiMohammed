@@ -1,12 +1,15 @@
 # Hi, I'm Mohammed 👋
 
-🗺️ **Geospatial Systems & Platform** | 🏗️ **ArcGIS Enterprise** | 🤖 **GeoAI & agentic engineering**
+🗺️ **Geospatial Systems & Platform** | 🏗️ **ArcGIS Enterprise & open-source GIS** | 🤖 **GeoAI & agentic engineering**
 
-I build and run enterprise GIS platforms, and the tools that make them easier to brand, integrate and operate.
+I build and run enterprise GIS platforms on ArcGIS and open-source stacks, and the tools that make them easier to brand, integrate and operate.
 
 ![ArcGIS](https://img.shields.io/badge/-ArcGIS-2C7AC3?style=flat-square&logo=arcgis&logoColor=white)
 ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![PostGIS](https://img.shields.io/badge/-PostGIS-336791?style=flat-square&logo=postgresql&logoColor=white)
+![GeoServer](https://img.shields.io/badge/-GeoServer-1E7BB6?style=flat-square)
+![MapLibre](https://img.shields.io/badge/-MapLibre-396CB2?style=flat-square&logo=maplibre&logoColor=white)
+![OpenStreetMap](https://img.shields.io/badge/-OpenStreetMap-7EBC6F?style=flat-square&logo=openstreetmap&logoColor=white)
 ![FME](https://img.shields.io/badge/-FME-F26722?style=flat-square)
 ![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
@@ -24,6 +27,7 @@ Tools I use every day, being prepared for open source:
 ## What I Work On
 
 - **ArcGIS Enterprise platforms** - Portal, Server, Data Store, high availability, disaster recovery and upgrades
+- **Open-source GIS** - PostGIS, GeoServer, MapLibre with Martin vector tiles, and OSRM/Valhalla routing on OpenStreetMap
 - **Data integration** - FME, PostGIS and SQL Server pipelines that keep spatial data moving
 - **Platform operations** - Linux and Windows servers, Docker, Kubernetes and monitoring
 - **GeoAI** - Local models and AI agents applied to real geospatial workflows
