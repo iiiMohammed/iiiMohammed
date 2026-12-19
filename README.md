@@ -13,13 +13,16 @@ I build and run enterprise GIS platforms, and the tools that make them easier to
 ![Kubernetes](https://img.shields.io/badge/-Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
 ![Linux](https://img.shields.io/badge/-Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 
+## Projects
+
+- 🛣️ **[OSM2Network for ArcGIS Pro](https://github.com/iiiMohammed/osm2network-arcgis-pro)** - Turn OpenStreetMap into routable network datasets with Driving, Walking and Cycling travel modes (Python toolbox) · [Download](https://github.com/iiiMohammed/osm2network-arcgis-pro/releases/latest)
+
 ## Coming Soon
 
 Tools I use every day, being prepared for open source:
 
 - 🎨 **Portal Skin** - Brand an ArcGIS Enterprise portal: palette, sign-in pages and a map attribution mark, with a visual style builder, contrast checks and one-step rollback
 - 🧭 **Portal+** - A fast, Portal-compatible catalog front end for ArcGIS Enterprise
-- 🛣️ **OSM2Network for ArcGIS Pro** - Turn OpenStreetMap into routable network datasets with Driving, Walking and Cycling travel modes (Python toolbox)
 
 ## What I Work On
 
