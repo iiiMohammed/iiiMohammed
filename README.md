@@ -32,6 +32,11 @@ Tools I use every day, being prepared for open source:
 
 > Simplest thing that works reliably. Automate the boring parts, verify before you ship, and leave every system easier to run than you found it.
 
+## Connect
+
+[![iMohamedlil](https://img.shields.io/badge/-iMohamedlil-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/iMohamedlil)
+[![GitHub](https://img.shields.io/badge/-Follow-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/iiiMohammed)
+
 ---
 
 <sub>ArcGIS and Esri are trademarks of their owners. These projects are independent and not affiliated with or endorsed by Esri.</sub>
