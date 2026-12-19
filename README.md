@@ -1,6 +1,6 @@
 # Hi, I'm Mohammed 👋
 
-🗺️ **Geospatial Systems & Platform ** | 🏗️ **ArcGIS Enterprise** | 🤖 **GeoAI & agentic engineering**
+🗺️ **Geospatial Systems & Platform** | 🏗️ **ArcGIS Enterprise** | 🤖 **GeoAI & agentic engineering**
 
 I build and run enterprise GIS platforms, and the tools that make them easier to brand, integrate and operate.
 
