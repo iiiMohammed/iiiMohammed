@@ -18,7 +18,7 @@ I build and run enterprise GIS platforms on ArcGIS and open-source stacks, and t
 
 ## Projects
 
-- 🛣️ **[OSM2Network for ArcGIS Pro](https://github.com/iiiMohammed/osm2network-arcgis-pro)** - Turn OpenStreetMap into routable network datasets with Driving, Walking and Cycling travel modes (Python toolbox) · [Download](https://github.com/iiiMohammed/osm2network-arcgis-pro/releases/latest)
+- 🛣️ **[OSM2Network for ArcGIS Pro](https://github.com/iiiMohammed/osm2network-arcgis-pro)** - ArcGIS Pro toolbox that builds routable network datasets from OpenStreetMap, with Driving, Walking and Cycling travel modes (Apache-2.0) · [Download](https://github.com/iiiMohammed/osm2network-arcgis-pro/releases/latest)
 
 ## Coming Soon
 
